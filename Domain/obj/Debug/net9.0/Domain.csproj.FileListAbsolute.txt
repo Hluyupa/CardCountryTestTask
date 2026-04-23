@@ -1,0 +1,12 @@
+C:\MyProjects\TestTask\test-task\Domain\bin\Debug\net9.0\Domain.deps.json
+C:\MyProjects\TestTask\test-task\Domain\bin\Debug\net9.0\Domain.dll
+C:\MyProjects\TestTask\test-task\Domain\bin\Debug\net9.0\Domain.pdb
+C:\MyProjects\TestTask\test-task\Domain\obj\Debug\net9.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\MyProjects\TestTask\test-task\Domain\obj\Debug\net9.0\Domain.AssemblyInfoInputs.cache
+C:\MyProjects\TestTask\test-task\Domain\obj\Debug\net9.0\Domain.AssemblyInfo.cs
+C:\MyProjects\TestTask\test-task\Domain\obj\Debug\net9.0\Domain.csproj.CoreCompileInputs.cache
+C:\MyProjects\TestTask\test-task\Domain\obj\Debug\net9.0\Domain.sourcelink.json
+C:\MyProjects\TestTask\test-task\Domain\obj\Debug\net9.0\Domain.dll
+C:\MyProjects\TestTask\test-task\Domain\obj\Debug\net9.0\refint\Domain.dll
+C:\MyProjects\TestTask\test-task\Domain\obj\Debug\net9.0\Domain.pdb
+C:\MyProjects\TestTask\test-task\Domain\obj\Debug\net9.0\ref\Domain.dll

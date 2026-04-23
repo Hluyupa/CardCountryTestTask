@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Application\Application.csproj" Type="Classic C#" />
+  <Project Path="Domain\Domain.csproj" Type="Classic C#" />
+  <Project Path="Infrastructure\Infrastructure.csproj" Type="Classic C#" />
+  <Project Path="task/task.csproj" />
+</Solution>
